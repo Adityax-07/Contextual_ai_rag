@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+contextual-client
+python-dotenv
+pydantic
+pandas
+requests
+tqdm
+matplotlib
+numpy
+scikit-learn
+pillow
